@@ -45,13 +45,7 @@ Time-Series Trend: Analyze seasonal and temporal variations in costs and deliver
 
 Interactive Filters: Drill down by region, carrier, or time period
 
-🔗 Project Links
 
-Interactive Tableau Dashboard:
-https://public.tableau.com/app/profile/raj.bhattacharjee3352/viz/SupplyChainPerformanceAnalyticsforGlamourGlowCosmeticsproject1/Dashboard4
-
-GitHub Repository:
-https://github.com/RajBhattachrya/Supply-Chain-Performance-Analytics-for-GlamourGlow-Cosmetics-project
 
 🚀 Insights & Key Takeaways
 
