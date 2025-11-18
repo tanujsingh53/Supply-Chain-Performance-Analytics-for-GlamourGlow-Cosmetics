@@ -61,5 +61,7 @@ Interactive dashboard allows stakeholders to simulate “what-if” scenarios fo
 👨‍💻 Author
 
 Tanuj Singh
+
 📧 LinkedIn URL- https://www.linkedin.com/in/tanuj-singh-101703a1/
+
 📍 Data Analytics | Business Intelligence | Tableau | SQL | Excel | Python | Power bi
